@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+tqdm
+# NUTS baseline (optional but used by src/exp_full.py)
+numpyro
+jax
